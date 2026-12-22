@@ -1,6 +1,6 @@
 cabal-version:      3.0
 name:               shellify
-version:            0.14.0.2
+version:            0.14.0.3
 
 author: Daniel Rolls
 maintainer: daniel.rolls.27@googlemail.com
